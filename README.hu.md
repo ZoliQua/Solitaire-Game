@@ -7,7 +7,7 @@ Típusbiztos pasziánsz **React 18**, **Vite** és **TypeScript** alapokon: hár
 lapot vagy sort, kattints egy lapra, és a legjobb helyre kerül, telefonon koppintásokkal játssz, vagy vidd végig az egész játszmát
 billentyűzettel. Tipp, visszavonás, biztonságos automatikus lépések és egygombos befejezés is van; a színeket alakjukról is
 megkülönböztetheted, így a szín csak ráadás.
-Önállóan is fut, **és** a **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)** tizenöt játékának egyike:
+Önállóan is fut, **és** a **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)** tizennyolc játékának egyike:
 játszd itt: [dulzoltan.hu/arcade/#/play/solitaire](https://dulzoltan.hu/arcade/#/play/solitaire).
 
 [![CI](https://github.com/ZoliQua/Solitaire-Game/actions/workflows/ci.yml/badge.svg)](https://github.com/ZoliQua/Solitaire-Game/actions/workflows/ci.yml)
@@ -57,6 +57,9 @@ Minden játék önálló repó, amely a portálba is becsatlakozik. Egy közös 
 | ♠️ **Solitaire** (ez a repó) | [Solitaire-Game](https://github.com/ZoliQua/Solitaire-Game) | Kártya |
 | 🎴 Ulti | [Ulti-Game](https://github.com/ZoliQua/Ulti-Game) | Kártya |
 | 🂡 Snapszer | [Snapszer-Game](https://github.com/ZoliQua/Snapszer-Game) | Kártya |
+| ♟️ Dáma | [Checkers-Game](https://github.com/ZoliQua/Checkers-Game) | Stratégia |
+| 🔳 Szudoku | [Sudoku-Game](https://github.com/ZoliQua/Sudoku-Game) | Logika |
+| 🖼️ Nonogram | [Nonogram-Game](https://github.com/ZoliQua/Nonogram-Game) | Logika |
 
 ## ✨ Funkciók
 

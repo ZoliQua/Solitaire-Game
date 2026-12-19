@@ -6,7 +6,7 @@ A type-safe Solitaire built with **React 18**, **Vite** and **TypeScript**: thre
 **Klondike** (draw 1 or draw 3), **Spider** (1, 2 or 4 suits) and **FreeCell** (the Microsoft deal numbers). Drag a card or a
 run, click a card to send it to the best place, tap your way through it on a phone, or play the whole game from the keyboard. Hints, undo, safe auto-moves and
 one-key auto-complete included; suits are told apart by shape, so colour is only a bonus.
-Runs on its own **and** as one of the fifteen games of **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)**:
+Runs on its own **and** as one of the eighteen games of **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)**:
 play it at [dulzoltan.hu/arcade/#/play/solitaire](https://dulzoltan.hu/arcade/#/play/solitaire).
 
 [![CI](https://github.com/ZoliQua/Solitaire-Game/actions/workflows/ci.yml/badge.svg)](https://github.com/ZoliQua/Solitaire-Game/actions/workflows/ci.yml)
@@ -56,6 +56,9 @@ Every game is a standalone repo that also plugs into the portal. They share one 
 | ♠️ **Solitaire** (this repo) | [Solitaire-Game](https://github.com/ZoliQua/Solitaire-Game) | Cards |
 | 🎴 Ulti | [Ulti-Game](https://github.com/ZoliQua/Ulti-Game) | Cards |
 | 🂡 Snapszer | [Snapszer-Game](https://github.com/ZoliQua/Snapszer-Game) | Cards |
+| ♟️ Checkers | [Checkers-Game](https://github.com/ZoliQua/Checkers-Game) | Strategy |
+| 🔳 Sudoku | [Sudoku-Game](https://github.com/ZoliQua/Sudoku-Game) | Logic |
+| 🖼️ Nonogram | [Nonogram-Game](https://github.com/ZoliQua/Nonogram-Game) | Logic |
 
 ## ✨ Features
 
