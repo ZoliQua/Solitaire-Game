@@ -6,6 +6,13 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.1.2] - 2026-12-21
+
+### Fixed
+- The overlay shortcuts (Start and Play again with Enter, the switch confirm with Enter) work after a mouse click on a
+  mode button or pile: the card takes the key instead of the clicked control. A control reached with the keyboard, or
+  one inside the card, still answers the key itself.
+
 ## [1.1.1] - 2026-12-19
 
 ### Changed
