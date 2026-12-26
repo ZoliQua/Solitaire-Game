@@ -7,7 +7,7 @@ Ein typsicheres Solitär mit **React 18**, **Vite** und **TypeScript**: drei kla
 Zieh eine Karte oder Reihe, klick eine Karte an, damit sie an den besten Platz geht, spiel auf dem Handy mit Antippen oder die
 ganze Partie mit der Tastatur. Tipps, Rückgängig, sichere automatische Züge und Fertigspielen per Tastendruck sind dabei; die
 Farben erkennst du auch an ihrer Form, die Farbe selbst ist nur ein Bonus.
-Läuft eigenständig **und** als eines der achtzehn Spiele von **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)**:
+Läuft eigenständig **und** als eines der einundzwanzig Spiele von **[Zoltan's Arcade](https://github.com/ZoliQua/Arcade-Game-Center)**:
 spiel es unter [dulzoltan.hu/arcade/#/play/solitaire](https://dulzoltan.hu/arcade/#/play/solitaire).
 
 [![CI](https://github.com/ZoliQua/Solitaire-Game/actions/workflows/ci.yml/badge.svg)](https://github.com/ZoliQua/Solitaire-Game/actions/workflows/ci.yml)
@@ -60,6 +60,9 @@ Jedes Spiel ist ein eigenständiges Repo, das sich auch ins Portal einklinkt. Al
 | ♟️ Dame | [Checkers-Game](https://github.com/ZoliQua/Checkers-Game) | Strategie |
 | 🔳 Sudoku | [Sudoku-Game](https://github.com/ZoliQua/Sudoku-Game) | Logik |
 | 🖼️ Nonogramm | [Nonogram-Game](https://github.com/ZoliQua/Nonogram-Game) | Logik |
+| 🌓 Reversi | [Reversi-Game](https://github.com/ZoliQua/Reversi-Game) | Strategie |
+| 🀫 Mahjong-Solitär | [Mahjong-Solitaire-Game](https://github.com/ZoliQua/Mahjong-Solitaire-Game) | Puzzle |
+| 🔤 Worträtsel | [Word-Guess-Game](https://github.com/ZoliQua/Word-Guess-Game) | Wortspiel |
 
 ## ✨ Funktionen
 
